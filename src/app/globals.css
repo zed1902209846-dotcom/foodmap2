@@ -1,0 +1,35 @@
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f4ee;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.map-pin {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  background: #b85d3f;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.28);
+  cursor: pointer;
+}
